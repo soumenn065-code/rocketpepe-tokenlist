@@ -1,0 +1,15 @@
+{
+  "name": "ROCKETPEPE Custom Token List",
+  "logoURI": "https://i.ibb.co/V0cS9MFs/rocketpepe.png",
+  "keywords": ["rocketpepe", "rpp", "meme", "crypto", "polygon"],
+  "tokens": [
+    {
+      "chainId": 137,
+      "address": "0xF91bFDda43f5994225822fd79e49eFA6330Ed73a",
+      "symbol": "RPP",
+      "name": "ROCKETPEPE",
+      "decimals": 18,
+      "logoURI": "https://i.ibb.co/V0cS9MFs/rocketpepe.png"
+    }
+  ]
+}
